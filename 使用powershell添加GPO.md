@@ -8,9 +8,6 @@ Group Policy Objects are Active Directory containers used to store groupings of 
 
 Examples
 -------------------------- EXAMPLE 1 --------------------------
-Description
-
------------
 
 This command creates a GPO in the domain of the user. The GPO is created with the specified comment.
 
@@ -18,19 +15,12 @@ This command creates a GPO in the domain of the user. The GPO is created with th
 `C:\PS>New-GPO -Name TestGPO -comment "This is a test GPO." `
 
 -------------------------- EXAMPLE 2 --------------------------
-Description
-
------------
 
 This command creates a GPO in the domain of the user. The GPO is pre-populated with the settings of the Starter GPO.
-
 
 `C:\PS>New-GPO -Name FromStarterGPO -StarterGPOName "Windows Vista EC Computer Starter GPO"`
 
 -------------------------- EXAMPLE 3 --------------------------
-Description
-
------------
 
 This command creates a new GPO ("TestGPO"), links it to the "Marketing" OU in the contoso.com domain, and grants the "Marketing Admins" security group permissions to edit the GPO.
 
