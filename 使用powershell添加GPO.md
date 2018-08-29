@@ -6,7 +6,6 @@ Group Policy Objects are Active Directory containers used to store groupings of 
 
 **win2012 and windows 8**
 
-Examples
 -------------------------- EXAMPLE 1 --------------------------
 
 This command creates a GPO in the domain of the user. The GPO is created with the specified comment.
