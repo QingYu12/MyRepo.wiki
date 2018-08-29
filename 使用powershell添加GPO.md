@@ -4,7 +4,7 @@ Group Policy Objects are Active Directory containers used to store groupings of 
 
 ## 添加GPO
 
-win2012 and windows 8
+**win2012 and windows 8**
 
 Examples
 -------------------------- EXAMPLE 1 --------------------------
@@ -15,8 +15,8 @@ Description
 This command creates a GPO in the domain of the user. The GPO is created with the specified comment.
 
 
-Windows PowerShell
-C:\PS>New-GPO -Name TestGPO -comment "This is a test GPO." 
+`C:\PS>New-GPO -Name TestGPO -comment "This is a test GPO." `
+
 -------------------------- EXAMPLE 2 --------------------------
 Description
 
@@ -25,8 +25,8 @@ Description
 This command creates a GPO in the domain of the user. The GPO is pre-populated with the settings of the Starter GPO.
 
 
-Windows PowerShell
-C:\PS>New-GPO -Name FromStarterGPO -StarterGPOName "Windows Vista EC Computer Starter GPO"
+`C:\PS>New-GPO -Name FromStarterGPO -StarterGPOName "Windows Vista EC Computer Starter GPO"`
+
 -------------------------- EXAMPLE 3 --------------------------
 Description
 
@@ -36,6 +36,4 @@ This command creates a new GPO ("TestGPO"), links it to the "Marketing" OU in th
 
 A GPO object is returned by the command, so you could continue to configure the new GPO by piping the output to other cmdlets. For example, you could set Registry preference items or registry-based policy settings by piping the output to Set-GPPrefRegistryValue or to Set-GPRegistryValue.
 
-
-Windows PowerShell
-C:\PS>new-gpo -name TestGPO | new-gplink -target "ou=marketing,dc=contoso,dc=com" | set-gppermissions -permissionlevel gpoedit -targetname "Marketing Admins" -targettype group 
+`C:\PS>new-gpo -name TestGPO | new-gplink -target "ou=marketing,dc=contoso,dc=com" | set-gppermissions -permissionlevel gpoedit -targetname "Marketing Admins" -targettype group `
