@@ -1,12 +1,13 @@
-## 什么是GPO
+### GPO
 
 Group Policy Objects are Active Directory containers used to store groupings of policy settings. These objects are then linked to specific sites, domains, or most commonly specific organizational units (OUs). According to Microsoft, “By default, computer Group Policy is updated in the background every 90 minutes, with a random offset of 0 to 30 minutes.“, which forces the application of specific settings to any machines in an OU/site where the GPO is linked. Sean Metcalf also just posted a great article explaining GPOs from an offensive perspective, which I highly recommend reading.
 
-## 添加GPO
+### Use powershell to edit GPO
 
 相关链接：
 
 https://technet.microsoft.com/library/hh967472(v=wps.620).aspx
+
 https://adsecurity.org/?p=2716
 
 **win2012 and windows 8**
