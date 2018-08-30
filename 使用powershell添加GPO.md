@@ -4,6 +4,8 @@ Group Policy Objects are Active Directory containers used to store groupings of 
 
 ## 添加GPO
 
+相关链接：https://technet.microsoft.com/library/hh967472(v=wps.620).aspx
+
 **win2012 and windows 8**
 
 -------------------------- EXAMPLE 1 --------------------------
